@@ -17,12 +17,14 @@
       <small>ระบบเช็คชื่อบุคลากร</small>
     </div>
   </div>
+
   <div class="top-actions">
     <span class="live">● ระบบบันทึกการปฏิบัติงาน</span>
     <button id="logoutButton" class="logout">ออกจากระบบ</button>
   </div>
 </header>
 
+<!-- หน้าเข้าสู่ระบบ -->
 <section id="loginScreen" class="login-screen">
   <form id="loginForm" class="login-card">
     <div class="crest login-crest">ช</div>
@@ -45,6 +47,7 @@
   </form>
 </section>
 
+<!-- หน้าหลัก -->
 <main id="appMain" class="hidden">
 
   <section class="welcome">
@@ -60,12 +63,14 @@
     </div>
   </section>
 
+  <!-- เมนู -->
   <nav class="tabs">
     <button class="tab active" data-view="attendance">เช็คชื่อประจำวัน</button>
     <button class="tab" data-view="people">จัดการบุคลากร</button>
     <button class="tab" data-view="reports">รายงานย้อนหลัง</button>
   </nav>
 
+  <!-- หน้าเช็คชื่อ -->
   <section id="attendanceView" class="view">
     <div class="stats" id="stats"></div>
 
@@ -75,7 +80,10 @@
           <h2>รายชื่อบุคลากร</h2>
           <p>เลือกสถานะของบุคลากรแต่ละคน แล้วกดบันทึก</p>
         </div>
-        <button class="primary" id="saveAttendance">บันทึกการเช็คชื่อ</button>
+
+        <button class="primary" id="saveAttendance">
+          บันทึกการเช็คชื่อ
+        </button>
       </div>
 
       <div class="tools">
@@ -103,6 +111,7 @@
     </div>
   </section>
 
+  <!-- หน้าจัดการบุคลากร -->
   <section id="peopleView" class="view hidden">
     <div class="panel">
       <div class="panelhead">
@@ -110,7 +119,10 @@
           <h2>จัดการข้อมูลบุคลากร</h2>
           <p>เพิ่ม แก้ไข หรือลบรายชื่อในระบบ</p>
         </div>
-        <button class="primary" id="addPerson">+ เพิ่มบุคลากร</button>
+
+        <button class="primary" id="addPerson">
+          + เพิ่มบุคลากร
+        </button>
       </div>
 
       <div class="tablewrap">
@@ -129,14 +141,33 @@
     </div>
   </section>
 
+  <!-- หน้ารายงานย้อนหลัง -->
   <section id="reportsView" class="view hidden">
     <div class="panel">
+
       <div class="panelhead">
         <div>
           <h2>รายงานย้อนหลัง</h2>
           <p>ดูสรุปตามวันที่จากข้อมูลที่บันทึกไว้</p>
         </div>
-        <button class="secondary" id="refreshReport">โหลดรายงาน</button>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+
+          <button class="secondary" id="refreshReport">
+            โหลดรายงาน
+          </button>
+
+          <a
+            class="primary"
+            href="https://docs.google.com/spreadsheets/d/1gepeBMWYCFZqlBueq-41lM0qr2E6TQ-XJmTeqJbMyZ0/edit?gid=1181562533#gid=1181562533"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center; padding:10px 16px;"
+          >
+            📊 เปิด Google Sheets
+          </a>
+
+        </div>
       </div>
 
       <div class="tablewrap">
@@ -155,15 +186,20 @@
           <tbody id="reportRows"></tbody>
         </table>
       </div>
+
     </div>
   </section>
 
-  <footer>โรงเรียนเชียรใหญ่ · ระบบเช็คชื่อบุคลากร</footer>
+  <footer>
+    โรงเรียนเชียรใหญ่ · ระบบเช็คชื่อบุคลากร
+  </footer>
 
 </main>
 
+<!-- หน้าต่างเพิ่มและแก้ไขบุคลากร -->
 <dialog id="personDialog">
   <form method="dialog" id="personForm">
+
     <h2 id="dialogTitle">เพิ่มบุคลากร</h2>
 
     <input type="hidden" id="personId">
@@ -195,6 +231,7 @@
         บันทึก
       </button>
     </div>
+
   </form>
 </dialog>
 
