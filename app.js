@@ -1,5 +1,5 @@
 // ใส่ URL ของ Google Apps Script Web App หลัง Deploy ในตัวแปรนี้
-const API_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const API_URL = "https://script.google.com/macros/s/AKfycbyv34hufw2n72HG_zIH3v9ILKI0Wv_inmnqshk_YIyiDy_PsdvMunJsK7pSUQy3dmlzOg/exec";
 const STATUSES = ["มาปกติ","ลาป่วย","ลากิจ","เข้าสาย","ไปราชการ","ไม่ทราบสาเหตุ"];
 const COLORS = {"มาปกติ":"#16834a","ลาป่วย":"#3978bd","ลากิจ":"#3978bd","เข้าสาย":"#b77908","ไปราชการ":"#7654a6","ไม่ทราบสาเหตุ":"#c0443d"};
 let people = [], records = {}, currentView = "attendance", sessionToken = sessionStorage.getItem("chiangyai_admin_session") || "";
